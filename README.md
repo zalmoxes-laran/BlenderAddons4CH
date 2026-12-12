@@ -309,6 +309,8 @@ To be copied into `C:\Users\[USER]\AppData\Roaming\Blender Foundation\Blender\[V
 
 - **glTF Blender Exporter**
   glTF import/export — now built into Blender. [GitHub](https://github.com/KhronosGroup/glTF-Blender-Exporter)
+- **Shapeweld .blend extractor** — `web`
+  Free browser tool: unpacks every packed texture of a .blend in its original format and lists the external images the file references but lacks; companion converters from .blend to GLB/FBX/OBJ/STL. [Website](https://shapeweld.com/tools/blend-extractor) · [Blender to GLB](https://shapeweld.com/tools/blend-to-glb)
 - **FBX Bundle** — *(legacy)*
   Batch FBX export — original link offline; moved to Superhive / Blender Market. [GitHub](https://github.com/V-Sekai/V-Sekai.blender-addon-fbx-bundle)
 
@@ -328,4 +330,4 @@ To be copied into `C:\Users\[USER]\AppData\Roaming\Blender Foundation\Blender\[V
 
 ---
 
-*Generated from 92 catalog entries. Last link verification: 2026-06-09.*
+*Generated from 93 catalog entries. Last link verification: 2026-06-09.*
